@@ -1,0 +1,442 @@
+
+/* =================================
+   ROOT VARIABLES
+================================= */
+:root {
+    --primary: #174a35;
+    --primary-dark: #103525;
+    --secondary: #f4c542;
+
+    --background: #f5f7f4;
+    --surface: #ffffff;
+
+    --text: #26352c;
+    --muted: #66736a;
+
+    --spacing-sm: 10px;
+    --spacing-md: 20px;
+    --spacing-lg: 40px;
+    --spacing-xl: 70px;
+
+    --radius: 12px;
+    --transition: 0.3s ease;
+}
+
+
+/* =================================
+   RESET AND GENERAL STYLES
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+
+/* =================================
+   HEADER AND NAVIGATION
+================================= */
+.header {
+    background: var(--primary);
+    padding: 15px 5%;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    background: var(--surface);
+    border-radius: 50%;
+    padding: 3px;
+}
+
+.logo-text h2 {
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.logo-text span {
+    color: #ffffff;
+    font-size: 12px;
+}
+
+
+/* NAVIGATION LINKS */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--surface);
+    text-decoration: none;
+    font-weight: bold;
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+    color: var(--secondary);
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+.hero {
+    min-height: 550px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: var(--spacing-xl) var(--spacing-md);
+
+    background:
+        linear-gradient(
+            rgba(10, 40, 25, 0.75),
+            rgba(10, 40, 25, 0.75)
+        ),
+        url("campus.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: var(--surface);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.welcome {
+    color: var(--secondary);
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   BUTTON
+================================= */
+.btn {
+    display: inline-block;
+
+    background: var(--secondary);
+    color: var(--primary-dark);
+
+    padding: 13px 28px;
+    border-radius: var(--radius);
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: var(--transition);
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background: var(--surface);
+    color: var(--primary);
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   ABOUT SECTION
+================================= */
+.about {
+    max-width: 950px;
+    margin: auto;
+
+    padding: var(--spacing-xl) var(--spacing-md);
+    text-align: center;
+}
+
+.about h2 {
+    color: var(--primary);
+    font-size: 32px;
+    margin-bottom: var(--spacing-md);
+}
+
+.about p {
+    color: var(--muted);
+    font-size: 17px;
+}
+
+
+/* =================================
+   ACTIVITIES SECTION
+================================= */
+.activities {
+    padding: var(--spacing-xl) 5%;
+    background: #e9f0e9;
+    text-align: center;
+}
+
+.activities h2 {
+    color: var(--primary);
+    font-size: 32px;
+    margin-bottom: var(--spacing-md);
+}
+
+.section-description {
+    color: var(--muted);
+    margin-bottom: 35px;
+}
+
+
+/* =================================
+   ACTIVITY GRID
+================================= */
+.activity-grid {
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* =================================
+   ACTIVITY CARDS
+================================= */
+.activity-card {
+    background: var(--surface);
+    padding: 30px 22px;
+
+    border-radius: var(--radius);
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    transition: var(--transition);
+}
+
+.activity-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.activity-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.activity-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.activity-card p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.activity-card a {
+    color: var(--primary);
+    font-weight: bold;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.activity-card a:hover,
+.activity-card a:focus-visible {
+    color: #b18413;
+}
+
+
+/* =================================
+   CONTACT SECTION
+================================= */
+.contact {
+    padding: var(--spacing-xl) var(--spacing-md);
+    text-align: center;
+}
+
+.contact h2 {
+    color: var(--primary);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+.footer {
+    background: var(--primary-dark);
+    color: var(--surface);
+
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.footer h3 {
+    margin-bottom: 8px;
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #c7d5ca;
+}
+
+
+/* =================================
+   FOCUS STATES
+================================= */
+a:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 4px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN - MOBILE
+================================= */
+@media screen and (max-width: 600px) {
+
+    /* HEADER */
+    .header {
+        padding: 15px;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* LOGO */
+    .logo img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logo-text h2 {
+        font-size: 20px;
+        color: #ffffff;
+    }
+
+    .logo-text span {
+        font-size: 11px;
+        color: #ffffff;
+    }
+
+    /* NAVIGATION */
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* HERO */
+    .hero {
+        min-height: 450px;
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .welcome {
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    /* ABOUT */
+    .about {
+        padding: 50px 20px;
+    }
+
+    .about h2 {
+        font-size: 26px;
+    }
+
+    .about p {
+        font-size: 15px;
+    }
+
+    /* ACTIVITIES */
+    .activities {
+        padding: 50px 20px;
+    }
+
+    .activities h2 {
+        font-size: 26px;
+    }
+
+    /* ACTIVITY GRID */
+    .activity-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* CONTACT */
+    .contact {
+        padding: 50px 20px;
+    }
+
+    .contact h2 {
+        font-size: 24px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 25px 15px;
+    }
+}
