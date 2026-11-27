@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Izza Mae Lobingco - Personal Profile</title>
+</head>
+<body id="top">
+
+  <header>
+    <h1>Izza Mae Lobingco</h1>
+    <p>3rd Year Computer Science Student</p>
+    <nav>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#schedule">Class Schedule</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <figure>
+        <img src="Izza.jpg" alt="Portrait of Izza Mae Lobingco smiling outdoors" width="250" height="250">
+        <figcaption>Izza Mae Lobingco</figcaption>
+      </figure>
+      <p>Hi! I am Izza Mae Lobingco, a 22-year-old 3rd year Computer Science student. I enjoy learning how to build clean, accessible websites from scratch. Outside of my coding subjects and coursework, I spend my free time drawing, playing guitar, and listening to music.</p>
+    </section>
+
+    <section id="schedule">
+      <h2>Class Schedule</h2>
+      <table border="1">
+        <caption>My Weekly Subjects</caption>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Monday / Wednesday</th>
+            <th>Tuesday / Thursday</th>
+            <th>Friday</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>08:00 AM - 09:30 AM</td>
+            <td>Algorithms and Complexity</td>
+            <td>Social Issues</td>
+            <td>Algorithms and Complexity</td>
+          </tr>
+          <tr>
+            <td>10:00 AM - 11:00 AM</td>
+            <td>Software Engineering 1</td>
+            <td>Methods of Research</td>
+            <td>Software Engineering 1</td>
+          </tr>
+          <tr>
+            <td>11:00 PM - 12:30 PM</td>
+            <td>Mobile App Development</td>
+            <td>Web Programming</td>
+            <td>Mobile App Development</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="name">Your Name:</label><br>
+          <input type="text" id="name" name="name" required minlength="2" placeholder="Enter your name">
+        </p>
+
+        <p>
+          <label for="email">Email Address:</label><br>
+          <input type="email" id="email" name="email" required placeholder="you@email.com">
+        </p>
+
+        <p>
+          <label for="topic">Topic:</label><br>
+          <select id="topic" name="topic" required>
+            <option value="">Select a topic</option>
+            <option value="school">School / Study Group</option>
+            <option value="project">Web Project</option>
+            <option value="hello">Just saying hi</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="date">Preferred Date to Reply:</label><br>
+          <input type="date" id="date" name="date" required>
+        </p>
+
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="4" cols="35" required minlength="5" placeholder="Type your message here..."></textarea>
+        </p>
+
+        <p>
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree">Confirm that my details are correct</label>
+        </p>
+
+        <p>
+          <button type="submit">Send</button>
+          <button type="reset">Clear</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Izza Mae Lobingco © 2026</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
